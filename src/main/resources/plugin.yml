@@ -1,0 +1,6 @@
+name: ItemZip
+version: '1.0'
+main: top.mores.itemZip.ItemZip
+api-version: '1.20'
+authors: [ Mores ]
+description: 物品压缩
